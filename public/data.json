@@ -1,0 +1,38 @@
+[
+  {
+    "id": "digitools",
+    "title": "DigiTools",
+    "description": "A lightweight web-based digital tools platform offering simple and useful utilities for everyday tasks. Built as a fast, responsive frontend project.",
+    "image": "https://i.ibb.co.com/PZbNBSp4/Screenshot-2026-04-27-192621.png",
+    "tags": ["React", "Tailwind CSS"],
+    "link": "https://digi-site-tools.netlify.app/",
+    "github": "https://github.com/saisabray/DigiTools",
+    "role": "Frontend Developer",
+    "year": "2026",
+    "fullDescription": "DigiTools is a comprehensive suite of web utilities designed to simplify daily digital tasks. From unit converters to password generators, this platform provides a unified interface for all your tool needs. Built with a focus on speed and user experience, it utilizes modern React patterns and Tailwind CSS for a sleek, responsive design."
+  },
+  {
+    "id": "keen-keeper",
+    "title": "Keen Keeper",
+    "description": "A modern web-based project hosted on Vercel, showcasing a responsive frontend application with clean UI and interactive components.",
+    "image": "https://i.ibb.co.com/tFz7vcQ/Screenshot-2026-04-27-193330.png",
+    "tags": ["Next.js", "JavaScript", "Tailwind CSS"],
+    "link": "https://keen-keeper-ten-chi.vercel.app/",
+    "github": "https://github.com/saisabray/Keen-Keeper",
+    "role": "Full Stack Developer",
+    "year": "2026",
+    "fullDescription": "Keen Keeper is a project management and organization tool that emphasizes clean visual design and intuitive user flows. Hosted on Vercel, it leverages Next.js for server-side rendering and optimized performance. The application features interactive task boards, progress tracking, and a highly customizable interface to suit various workflow styles."
+  },
+  {
+    "id": "github-issue-tracker",
+    "title": "Github Issue Tracker",
+    "description": "A web-based GitHub Issues Tracker that allows users to view and manage repository issues in a clean, interactive interface.",
+    "image": "https://i.ibb.co.com/q3q8zpn7/Screenshot-2026-04-27-194146.png",
+    "tags": ["Tailwind CSS", "JavaScript"],
+    "link": "https://github-issues-tracker-ph.netlify.app/",
+    "github": "https://github.com/saisabray/Github-Issue-Tracker",
+    "role": "Frontend Web Developer",
+    "year": "2026",
+    "fullDescription": "This GitHub Issue Tracker provides a streamlined way to manage your repository's issues. By integrating directly with the GitHub API, users can view, filter, and track issues in real-time. The interface is built with Tailwind CSS, ensuring a modern look that stays consistent across devices. It's an ideal tool for developers looking for a more focused issue management experience."
+  }
+]
